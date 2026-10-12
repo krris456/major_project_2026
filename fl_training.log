@@ -1,0 +1,115 @@
+[93mWARNING [0m:   DEPRECATED FEATURE: The `run_simulation` function is deprecated and will be removed in a future version of Flower. Please use `flwr run` in the CLI instead to run your simulation. Refer to the Flower Tutorials for more details: https://flower.ai/docs/framework/tutorial-quickstart-pytorch.html
+
+            This is a deprecated feature. It will be removed
+            entirely in future versions of Flower.
+        
+[92mINFO [0m:      Starting Flower ServerApp, config: num_rounds=10, no round_timeout
+[92mINFO [0m:      
+[92mINFO [0m:      [INIT]
+[92mINFO [0m:      Using initial global parameters provided by strategy
+[92mINFO [0m:      Starting evaluation of initial global parameters
+/home/krrish/major_project_2026/.myvenv/lib/python3.14/site-packages/ray/_private/worker.py:2051: FutureWarning: Tip: In future versions of Ray, Ray will no longer override accelerator visible devices env var if num_gpus=0 or num_gpus=None (default). To enable this behavior and turn off this error message, set RAY_ACCEL_ENV_VAR_OVERRIDE_ON_ZERO=0
+  warnings.warn(
+[92mINFO [0m:      initial parameters (loss, other metrics): 2.3105072824260855, {'accuracy': 0.1036}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 1]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[93mWARNING [0m:   No fit_metrics_aggregation_fn provided
+[92mINFO [0m:      fit progress: (1, 1.9384002610097957, {'accuracy': 0.3548}, 34.33693181599847)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 2]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (2, 1.5292134948923617, {'accuracy': 0.4429}, 65.10221586399894)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 3]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (3, 1.377793330180494, {'accuracy': 0.4945}, 93.93703020699832)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 4]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (4, 1.2714766414859626, {'accuracy': 0.5332}, 124.2893762449985)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 5]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (5, 1.2011774106870723, {'accuracy': 0.566}, 153.73582113299926)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 6]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (6, 1.1647620329374, {'accuracy': 0.5778}, 182.48855759899925)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 7]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (7, 1.084484870675244, {'accuracy': 0.611}, 211.5733897959999)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 8]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (8, 1.0320665662801718, {'accuracy': 0.6336}, 242.1877823349987)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 9]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (9, 1.0367132025428965, {'accuracy': 0.6302}, 274.2216236759996)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 10]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (10, 0.9924338920206963, {'accuracy': 0.6495}, 304.2258232919994)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [SUMMARY]
+[92mINFO [0m:      Run finished 10 round(s) in 304.23s
+[92mINFO [0m:      	History (loss, centralized):
+[92mINFO [0m:      		round 0: 2.3105072824260855
+[92mINFO [0m:      		round 1: 1.9384002610097957
+[92mINFO [0m:      		round 2: 1.5292134948923617
+[92mINFO [0m:      		round 3: 1.377793330180494
+[92mINFO [0m:      		round 4: 1.2714766414859626
+[92mINFO [0m:      		round 5: 1.2011774106870723
+[92mINFO [0m:      		round 6: 1.1647620329374
+[92mINFO [0m:      		round 7: 1.084484870675244
+[92mINFO [0m:      		round 8: 1.0320665662801718
+[92mINFO [0m:      		round 9: 1.0367132025428965
+[92mINFO [0m:      		round 10: 0.9924338920206963
+[92mINFO [0m:      	History (metrics, centralized):
+[92mINFO [0m:      	{'accuracy': [(0, 0.1036),
+[92mINFO [0m:      	              (1, 0.3548),
+[92mINFO [0m:      	              (2, 0.4429),
+[92mINFO [0m:      	              (3, 0.4945),
+[92mINFO [0m:      	              (4, 0.5332),
+[92mINFO [0m:      	              (5, 0.566),
+[92mINFO [0m:      	              (6, 0.5778),
+[92mINFO [0m:      	              (7, 0.611),
+[92mINFO [0m:      	              (8, 0.6336),
+[92mINFO [0m:      	              (9, 0.6302),
+[92mINFO [0m:      	              (10, 0.6495)]}
+[92mINFO [0m:      
+[36m(ClientAppActor pid=46301)[0m [93mWARNING [0m:   Manually terminating ClientAppActor
+[36m(ClientAppActor pid=46303)[0m [93mWARNING [0m:   Manually terminating ClientAppActor[32m [repeated 11x across cluster] (Ray deduplicates logs by default. Set RAY_DEDUP_LOGS=0 to disable log deduplication, or see https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#log-deduplication for more options.)[0m
+Global round 0: Test Accuracy = 10.36%
+Global round 1: Test Accuracy = 35.48%
+Global round 2: Test Accuracy = 44.29%
+Global round 3: Test Accuracy = 49.45%
+Global round 4: Test Accuracy = 53.32%
+Global round 5: Test Accuracy = 56.60%
+Global round 6: Test Accuracy = 57.78%
+Global round 7: Test Accuracy = 61.10%
+Global round 8: Test Accuracy = 63.36%
+Global round 9: Test Accuracy = 63.02%
+Global round 10: Test Accuracy = 64.95%

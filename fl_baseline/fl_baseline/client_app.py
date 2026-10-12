@@ -28,6 +28,8 @@ class FlowerClient(NumPyClient):
 
 
 def client_fn(context: Context):
+    torch.set_num_threads(1)
+    
     partition_id = context.node_config["partition-id"]
     num_partitions = context.node_config["num-partitions"]
     local_epochs = context.run_config.get("local-epochs", 1)
