@@ -49,7 +49,7 @@ def get_evaluate_fn():
         if server_round > 0:
             torch.save(
                 model.state_dict(),
-                "fl_model.pth"
+                "fl_smoketest.pth"
             )
 
         return float(loss), {"accuracy": float(accuracy)}
@@ -74,7 +74,7 @@ def server_fn(context: Context):
         evaluate_fn=get_evaluate_fn()
     )
 
-    config = ServerConfig(num_rounds=10)
+    config = ServerConfig(num_rounds=1)
 
     return ServerAppComponents(
         strategy=strategy,
