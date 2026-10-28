@@ -1,0 +1,85 @@
+10/28/2026 22:19:35:DEBUG:backend_config: {'client_resources': {'num_cpus': 1, 'num_gpus': 0.0}}
+10/28/2026 22:19:35:DEBUG:Pre-registering run with id 10693956173751748170
+10/28/2026 22:19:35:DEBUG:Using InMemoryObjectStore
+10/28/2026 22:19:35:DEBUG:Using InMemoryState
+10/28/2026 22:19:35:DEBUG:Using InMemoryState
+10/28/2026 22:19:35:DEBUG:Using InMemoryState
+10/28/2026 22:19:35:DEBUG:Registered 5 nodes
+10/28/2026 22:19:35:DEBUG:Supported backends: ['ray']
+10/28/2026 22:19:35:DEBUG:Initialising: RayBackend
+10/28/2026 22:19:35:DEBUG:Backend config: {'client_resources': {'num_cpus': 1, 'num_gpus': 0.0}, 'init_args': {'logging_level': 30, 'log_to_driver': True}, 'actor': {'tensorflow': 0}}
+2026-10-28 22:19:35,248	WARNING authentication_token_setup.py:85 -- Token authentication is enabled for this Ray cluster. Set RAY_AUTH_MODE=disabled to opt out. For more information, see https://docs.ray.io/en/latest/ray-security/token-auth.html
+[92mINFO [0m:      Starting Flower ServerApp, config: num_rounds=1, no round_timeout
+10/28/2026 22:19:36:INFO:Starting Flower ServerApp, config: num_rounds=1, no round_timeout
+[92mINFO [0m:      
+10/28/2026 22:19:36:INFO:
+[92mINFO [0m:      [INIT]
+10/28/2026 22:19:36:INFO:[INIT]
+[92mINFO [0m:      Using initial global parameters provided by strategy
+10/28/2026 22:19:36:INFO:Using initial global parameters provided by strategy
+[92mINFO [0m:      Starting evaluation of initial global parameters
+10/28/2026 22:19:36:INFO:Starting evaluation of initial global parameters
+10/28/2026 22:19:38:DEBUG:Constructed ActorPool with: 12 actors
+10/28/2026 22:19:38:DEBUG:Using InMemoryState
+[92mINFO [0m:      initial parameters (loss, other metrics): 2.306736674489854, {'accuracy': 0.0984}
+10/28/2026 22:19:42:INFO:initial parameters (loss, other metrics): 2.306736674489854, {'accuracy': 0.0984}
+[92mINFO [0m:      
+10/28/2026 22:19:42:INFO:
+[92mINFO [0m:      [ROUND 1]
+10/28/2026 22:19:42:INFO:[ROUND 1]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+10/28/2026 22:19:42:INFO:configure_fit: strategy sampled 5 clients (out of 5)
+[36m(ClientAppActor pid=318814)[0m /home/krrish/Projects/major_project_2026/.myvenv/lib/python3.14/site-packages/opacus/privacy_engine.py:98: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+[36m(ClientAppActor pid=318814)[0m   warnings.warn(
+[36m(ClientAppActor pid=318814)[0m /home/krrish/Projects/major_project_2026/dp_fl/training.py:74: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+[36m(ClientAppActor pid=318814)[0m   loss.backward()
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+10/28/2026 22:20:32:INFO:aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (1, 2.2636177509645874, {'accuracy': 0.1767}, 53.094812325998646)
+10/28/2026 22:20:35:INFO:fit progress: (1, 2.2636177509645874, {'accuracy': 0.1767}, 53.094812325998646)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+10/28/2026 22:20:35:INFO:configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+10/28/2026 22:20:35:INFO:
+[92mINFO [0m:      [SUMMARY]
+10/28/2026 22:20:35:INFO:[SUMMARY]
+[92mINFO [0m:      Run finished 1 round(s) in 53.10s
+10/28/2026 22:20:35:INFO:Run finished 1 round(s) in 53.10s
+[92mINFO [0m:      	History (loss, centralized):
+10/28/2026 22:20:35:INFO:	History (loss, centralized):
+[92mINFO [0m:      		round 0: 2.306736674489854
+10/28/2026 22:20:35:INFO:		round 0: 2.306736674489854
+[92mINFO [0m:      		round 1: 2.2636177509645874
+10/28/2026 22:20:35:INFO:		round 1: 2.2636177509645874
+[92mINFO [0m:      	History (metrics, distributed, fit):
+10/28/2026 22:20:35:INFO:	History (metrics, distributed, fit):
+[92mINFO [0m:      	{'max_epsilon': [(1, 1.3451447948877064)]}
+10/28/2026 22:20:35:INFO:	{'max_epsilon': [(1, 1.3451447948877064)]}
+[92mINFO [0m:      	History (metrics, centralized):
+10/28/2026 22:20:35:INFO:	History (metrics, centralized):
+[92mINFO [0m:      	{'accuracy': [(0, 0.0984), (1, 0.1767)]}
+10/28/2026 22:20:35:INFO:	{'accuracy': [(0, 0.0984), (1, 0.1767)]}
+[92mINFO [0m:      
+10/28/2026 22:20:35:INFO:
+10/28/2026 22:20:35:DEBUG:ServerApp finished running.
+10/28/2026 22:20:35:DEBUG:ServerApp finished running.
+10/28/2026 22:20:35:DEBUG:Triggered stop event for Simulation Engine.
+10/28/2026 22:20:36:DEBUG:Terminated 12 actors
+[36m(ClientAppActor pid=318813)[0m [93mWARNING [0m:   Manually terminating ClientAppActor
+[36m(ClientAppActor pid=318811)[0m /home/krrish/Projects/major_project_2026/.myvenv/lib/python3.14/site-packages/opacus/privacy_engine.py:98: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.[32m [repeated 4x across cluster][0m
+[36m(ClientAppActor pid=318811)[0m   warnings.warn([32m [repeated 4x across cluster][0m
+[36m(ClientAppActor pid=318811)[0m /home/krrish/Projects/major_project_2026/dp_fl/training.py:74: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.[32m [repeated 4x across cluster][0m
+[36m(ClientAppActor pid=318811)[0m   loss.backward()[32m [repeated 4x across cluster][0m
+[36m(ClientAppActor pid=318807)[0m 10/28/2026 22:20:36:WARNING:Manually terminating ClientAppActor
+[36m(ClientAppActor pid=318811)[0m [93mWARNING [0m:   Manually terminating ClientAppActor[32m [repeated 11x across cluster][0m
+[36m(ClientAppActor pid=318811)[0m 10/28/2026 22:20:36:WARNING:Manually terminating ClientAppActor[32m [repeated 4x across cluster][0m
+10/28/2026 22:20:38:DEBUG:Terminated RayBackend
+10/28/2026 22:20:38:DEBUG:Stopping Simulation Engine now.
+Starting DP-Federated Learning simulation
+DP-FL Round 0: Test Accuracy = 9.84%
+[36m(ClientAppActor pid=318814)[0m DP training completed: 44 steps, sample rate=0.022727
+[36m(ClientAppActor pid=318808)[0m DP training completed: 77 steps, sample rate=0.012987
+[36m(ClientAppActor pid=318811)[0m DP training completed: 76 steps, sample rate=0.013158
+[36m(ClientAppActor pid=318816)[0m DP training completed: 97 steps, sample rate=0.010309[32m [repeated 2x across cluster] (Ray deduplicates logs by default. Set RAY_DEDUP_LOGS=0 to disable log deduplication, or see https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#log-deduplication for more options.)[0m
+DP Round 1: Maximum cumulative epsilon = 1.3451
+DP-FL Round 1: Test Accuracy = 17.67%

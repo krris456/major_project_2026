@@ -1,0 +1,299 @@
+10/28/2026 22:25:36:DEBUG:backend_config: {'client_resources': {'num_cpus': 1, 'num_gpus': 0.0}}
+10/28/2026 22:25:36:DEBUG:Pre-registering run with id 16096884429294976061
+10/28/2026 22:25:36:DEBUG:Using InMemoryObjectStore
+10/28/2026 22:25:36:DEBUG:Using InMemoryState
+10/28/2026 22:25:36:DEBUG:Using InMemoryState
+10/28/2026 22:25:36:DEBUG:Using InMemoryState
+10/28/2026 22:25:36:DEBUG:Registered 5 nodes
+10/28/2026 22:25:36:DEBUG:Supported backends: ['ray']
+10/28/2026 22:25:36:DEBUG:Initialising: RayBackend
+10/28/2026 22:25:36:DEBUG:Backend config: {'client_resources': {'num_cpus': 1, 'num_gpus': 0.0}, 'init_args': {'logging_level': 30, 'log_to_driver': True}, 'actor': {'tensorflow': 0}}
+2026-10-28 22:25:36,929	WARNING authentication_token_setup.py:85 -- Token authentication is enabled for this Ray cluster. Set RAY_AUTH_MODE=disabled to opt out. For more information, see https://docs.ray.io/en/latest/ray-security/token-auth.html
+[92mINFO [0m:      Starting Flower ServerApp, config: num_rounds=10, no round_timeout
+10/28/2026 22:25:37:INFO:Starting Flower ServerApp, config: num_rounds=10, no round_timeout
+[92mINFO [0m:      
+10/28/2026 22:25:37:INFO:
+[92mINFO [0m:      [INIT]
+10/28/2026 22:25:37:INFO:[INIT]
+[92mINFO [0m:      Using initial global parameters provided by strategy
+10/28/2026 22:25:37:INFO:Using initial global parameters provided by strategy
+[92mINFO [0m:      Starting evaluation of initial global parameters
+10/28/2026 22:25:37:INFO:Starting evaluation of initial global parameters
+10/28/2026 22:25:39:DEBUG:Constructed ActorPool with: 12 actors
+10/28/2026 22:25:39:DEBUG:Using InMemoryState
+[92mINFO [0m:      initial parameters (loss, other metrics): 2.3049560166612455, {'accuracy': 0.0983}
+10/28/2026 22:25:43:INFO:initial parameters (loss, other metrics): 2.3049560166612455, {'accuracy': 0.0983}
+[92mINFO [0m:      
+10/28/2026 22:25:43:INFO:
+[92mINFO [0m:      [ROUND 1]
+10/28/2026 22:25:43:INFO:[ROUND 1]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+10/28/2026 22:25:43:INFO:configure_fit: strategy sampled 5 clients (out of 5)
+[36m(ClientAppActor pid=320632)[0m /home/krrish/Projects/major_project_2026/.myvenv/lib/python3.14/site-packages/opacus/privacy_engine.py:98: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+[36m(ClientAppActor pid=320632)[0m   warnings.warn(
+[36m(ClientAppActor pid=320632)[0m /home/krrish/Projects/major_project_2026/dp_fl/training.py:74: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+[36m(ClientAppActor pid=320632)[0m   loss.backward()
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+10/28/2026 22:26:30:INFO:aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (1, 2.2416293168369728, {'accuracy': 0.1775}, 49.624028051002824)
+10/28/2026 22:26:33:INFO:fit progress: (1, 2.2416293168369728, {'accuracy': 0.1775}, 49.624028051002824)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+10/28/2026 22:26:33:INFO:configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+10/28/2026 22:26:33:INFO:
+[92mINFO [0m:      [ROUND 2]
+10/28/2026 22:26:33:INFO:[ROUND 2]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+10/28/2026 22:26:33:INFO:configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+10/28/2026 22:27:26:INFO:aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (2, 2.1505349210545988, {'accuracy': 0.2255}, 105.73248858900115)
+10/28/2026 22:27:29:INFO:fit progress: (2, 2.1505349210545988, {'accuracy': 0.2255}, 105.73248858900115)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+10/28/2026 22:27:29:INFO:configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+10/28/2026 22:27:29:INFO:
+[92mINFO [0m:      [ROUND 3]
+10/28/2026 22:27:29:INFO:[ROUND 3]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+10/28/2026 22:27:29:INFO:configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+10/28/2026 22:28:19:INFO:aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (3, 2.0725348478631127, {'accuracy': 0.2753}, 158.22641349100013)
+10/28/2026 22:28:21:INFO:fit progress: (3, 2.0725348478631127, {'accuracy': 0.2753}, 158.22641349100013)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+10/28/2026 22:28:21:INFO:configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+10/28/2026 22:28:21:INFO:
+[92mINFO [0m:      [ROUND 4]
+10/28/2026 22:28:21:INFO:[ROUND 4]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+10/28/2026 22:28:21:INFO:configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+10/28/2026 22:29:09:INFO:aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (4, 2.028641586062274, {'accuracy': 0.3033}, 209.26632520800194)
+10/28/2026 22:29:12:INFO:fit progress: (4, 2.028641586062274, {'accuracy': 0.3033}, 209.26632520800194)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+10/28/2026 22:29:12:INFO:configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+10/28/2026 22:29:12:INFO:
+[92mINFO [0m:      [ROUND 5]
+10/28/2026 22:29:12:INFO:[ROUND 5]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+10/28/2026 22:29:12:INFO:configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+10/28/2026 22:29:56:INFO:aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (5, 2.007316187967228, {'accuracy': 0.3143}, 255.82735769000283)
+10/28/2026 22:29:59:INFO:fit progress: (5, 2.007316187967228, {'accuracy': 0.3143}, 255.82735769000283)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+10/28/2026 22:29:59:INFO:configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+10/28/2026 22:29:59:INFO:
+[92mINFO [0m:      [ROUND 6]
+10/28/2026 22:29:59:INFO:[ROUND 6]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+10/28/2026 22:29:59:INFO:configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+10/28/2026 22:30:50:INFO:aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (6, 2.0062503558170945, {'accuracy': 0.3253}, 309.8689729550024)
+10/28/2026 22:30:53:INFO:fit progress: (6, 2.0062503558170945, {'accuracy': 0.3253}, 309.8689729550024)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+10/28/2026 22:30:53:INFO:configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+10/28/2026 22:30:53:INFO:
+[92mINFO [0m:      [ROUND 7]
+10/28/2026 22:30:53:INFO:[ROUND 7]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+10/28/2026 22:30:53:INFO:configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+10/28/2026 22:31:43:INFO:aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (7, 1.9982000136677223, {'accuracy': 0.3378}, 363.5764376270017)
+10/28/2026 22:31:47:INFO:fit progress: (7, 1.9982000136677223, {'accuracy': 0.3378}, 363.5764376270017)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+10/28/2026 22:31:47:INFO:configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+10/28/2026 22:31:47:INFO:
+[92mINFO [0m:      [ROUND 8]
+10/28/2026 22:31:47:INFO:[ROUND 8]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+10/28/2026 22:31:47:INFO:configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+10/28/2026 22:32:38:INFO:aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (8, 1.991613108900529, {'accuracy': 0.3407}, 418.2701977329998)
+10/28/2026 22:32:41:INFO:fit progress: (8, 1.991613108900529, {'accuracy': 0.3407}, 418.2701977329998)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+10/28/2026 22:32:41:INFO:configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+10/28/2026 22:32:41:INFO:
+[92mINFO [0m:      [ROUND 9]
+10/28/2026 22:32:41:INFO:[ROUND 9]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+10/28/2026 22:32:41:INFO:configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+10/28/2026 22:33:26:INFO:aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (9, 2.0008378134498113, {'accuracy': 0.3473}, 466.18388933200185)
+10/28/2026 22:33:29:INFO:fit progress: (9, 2.0008378134498113, {'accuracy': 0.3473}, 466.18388933200185)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+10/28/2026 22:33:29:INFO:configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+10/28/2026 22:33:29:INFO:
+[92mINFO [0m:      [ROUND 10]
+10/28/2026 22:33:29:INFO:[ROUND 10]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 5)
+10/28/2026 22:33:29:INFO:configure_fit: strategy sampled 5 clients (out of 5)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+10/28/2026 22:34:22:INFO:aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (10, 1.9751615916626364, {'accuracy': 0.358}, 522.6208604620006)
+10/28/2026 22:34:26:INFO:fit progress: (10, 1.9751615916626364, {'accuracy': 0.358}, 522.6208604620006)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+10/28/2026 22:34:26:INFO:configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+10/28/2026 22:34:26:INFO:
+[92mINFO [0m:      [SUMMARY]
+10/28/2026 22:34:26:INFO:[SUMMARY]
+[92mINFO [0m:      Run finished 10 round(s) in 522.62s
+10/28/2026 22:34:26:INFO:Run finished 10 round(s) in 522.62s
+[92mINFO [0m:      	History (loss, centralized):
+10/28/2026 22:34:26:INFO:	History (loss, centralized):
+[92mINFO [0m:      		round 0: 2.3049560166612455
+10/28/2026 22:34:26:INFO:		round 0: 2.3049560166612455
+[92mINFO [0m:      		round 1: 2.2416293168369728
+10/28/2026 22:34:26:INFO:		round 1: 2.2416293168369728
+[92mINFO [0m:      		round 2: 2.1505349210545988
+10/28/2026 22:34:26:INFO:		round 2: 2.1505349210545988
+[92mINFO [0m:      		round 3: 2.0725348478631127
+10/28/2026 22:34:26:INFO:		round 3: 2.0725348478631127
+[92mINFO [0m:      		round 4: 2.028641586062274
+10/28/2026 22:34:26:INFO:		round 4: 2.028641586062274
+[92mINFO [0m:      		round 5: 2.007316187967228
+10/28/2026 22:34:26:INFO:		round 5: 2.007316187967228
+[92mINFO [0m:      		round 6: 2.0062503558170945
+10/28/2026 22:34:26:INFO:		round 6: 2.0062503558170945
+[92mINFO [0m:      		round 7: 1.9982000136677223
+10/28/2026 22:34:26:INFO:		round 7: 1.9982000136677223
+[92mINFO [0m:      		round 8: 1.991613108900529
+10/28/2026 22:34:26:INFO:		round 8: 1.991613108900529
+[92mINFO [0m:      		round 9: 2.0008378134498113
+10/28/2026 22:34:26:INFO:		round 9: 2.0008378134498113
+[92mINFO [0m:      		round 10: 1.9751615916626364
+10/28/2026 22:34:26:INFO:		round 10: 1.9751615916626364
+[92mINFO [0m:      	History (metrics, distributed, fit):
+10/28/2026 22:34:26:INFO:	History (metrics, distributed, fit):
+[92mINFO [0m:      	{'max_epsilon': [(1, 1.3451447948877064),
+10/28/2026 22:34:26:INFO:	{'max_epsilon': [(1, 1.3451447948877064),
+[92mINFO [0m:      	                 (2, 1.5608329759003925),
+10/28/2026 22:34:26:INFO:	                 (2, 1.5608329759003925),
+[92mINFO [0m:      	                 (3, 1.7490255540238944),
+10/28/2026 22:34:26:INFO:	                 (3, 1.7490255540238944),
+[92mINFO [0m:      	                 (4, 1.9216697124321536),
+10/28/2026 22:34:26:INFO:	                 (4, 1.9216697124321536),
+[92mINFO [0m:      	                 (5, 2.08318296180004),
+10/28/2026 22:34:26:INFO:	                 (5, 2.08318296180004),
+[92mINFO [0m:      	                 (6, 2.235751262759808),
+10/28/2026 22:34:26:INFO:	                 (6, 2.235751262759808),
+[92mINFO [0m:      	                 (7, 2.3808292059664233),
+10/28/2026 22:34:26:INFO:	                 (7, 2.3808292059664233),
+[92mINFO [0m:      	                 (8, 2.519513833038669),
+10/28/2026 22:34:26:INFO:	                 (8, 2.519513833038669),
+[92mINFO [0m:      	                 (9, 2.6525962530675966),
+10/28/2026 22:34:26:INFO:	                 (9, 2.6525962530675966),
+[92mINFO [0m:      	                 (10, 2.780354154501731)]}
+10/28/2026 22:34:26:INFO:	                 (10, 2.780354154501731)]}
+[92mINFO [0m:      	History (metrics, centralized):
+10/28/2026 22:34:26:INFO:	History (metrics, centralized):
+[92mINFO [0m:      	{'accuracy': [(0, 0.0983),
+10/28/2026 22:34:26:INFO:	{'accuracy': [(0, 0.0983),
+[92mINFO [0m:      	              (1, 0.1775),
+10/28/2026 22:34:26:INFO:	              (1, 0.1775),
+[92mINFO [0m:      	              (2, 0.2255),
+10/28/2026 22:34:26:INFO:	              (2, 0.2255),
+[92mINFO [0m:      	              (3, 0.2753),
+10/28/2026 22:34:26:INFO:	              (3, 0.2753),
+[92mINFO [0m:      	              (4, 0.3033),
+10/28/2026 22:34:26:INFO:	              (4, 0.3033),
+[92mINFO [0m:      	              (5, 0.3143),
+10/28/2026 22:34:26:INFO:	              (5, 0.3143),
+[92mINFO [0m:      	              (6, 0.3253),
+10/28/2026 22:34:26:INFO:	              (6, 0.3253),
+[92mINFO [0m:      	              (7, 0.3378),
+10/28/2026 22:34:26:INFO:	              (7, 0.3378),
+[92mINFO [0m:      	              (8, 0.3407),
+10/28/2026 22:34:26:INFO:	              (8, 0.3407),
+[92mINFO [0m:      	              (9, 0.3473),
+10/28/2026 22:34:26:INFO:	              (9, 0.3473),
+[92mINFO [0m:      	              (10, 0.358)]}
+10/28/2026 22:34:26:INFO:	              (10, 0.358)]}
+[92mINFO [0m:      
+10/28/2026 22:34:26:INFO:
+10/28/2026 22:34:26:DEBUG:ServerApp finished running.
+10/28/2026 22:34:26:DEBUG:ServerApp finished running.
+10/28/2026 22:34:26:DEBUG:Triggered stop event for Simulation Engine.
+10/28/2026 22:34:26:DEBUG:Terminated 12 actors
+[36m(ClientAppActor pid=320629)[0m [93mWARNING [0m:   Manually terminating ClientAppActor
+[36m(ClientAppActor pid=320629)[0m 10/28/2026 22:34:26:WARNING:Manually terminating ClientAppActor
+[36m(ClientAppActor pid=320636)[0m /home/krrish/Projects/major_project_2026/.myvenv/lib/python3.14/site-packages/opacus/privacy_engine.py:98: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.[32m [repeated 4x across cluster][0m
+[36m(ClientAppActor pid=320636)[0m   warnings.warn([32m [repeated 4x across cluster][0m
+[36m(ClientAppActor pid=320636)[0m /home/krrish/Projects/major_project_2026/dp_fl/training.py:74: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.[32m [repeated 4x across cluster][0m
+[36m(ClientAppActor pid=320636)[0m   loss.backward()[32m [repeated 4x across cluster][0m
+[36m(ClientAppActor pid=320625)[0m [93mWARNING [0m:   Manually terminating ClientAppActor[32m [repeated 11x across cluster][0m
+[36m(ClientAppActor pid=320632)[0m 10/28/2026 22:34:26:WARNING:Manually terminating ClientAppActor[32m [repeated 4x across cluster][0m
+10/28/2026 22:34:28:DEBUG:Terminated RayBackend
+10/28/2026 22:34:28:DEBUG:Stopping Simulation Engine now.
+Starting DP-Federated Learning simulation
+DP-FL Round 0: Test Accuracy = 9.83%
+[36m(ClientAppActor pid=320631)[0m DP training completed: 44 steps, sample rate=0.022727
+[36m(ClientAppActor pid=320636)[0m DP training completed: 97 steps, sample rate=0.010309[32m [repeated 2x across cluster] (Ray deduplicates logs by default. Set RAY_DEDUP_LOGS=0 to disable log deduplication, or see https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#log-deduplication for more options.)[0m
+DP Round 1: Maximum cumulative epsilon = 1.3451
+DP-FL Round 1: Test Accuracy = 17.75%
+[36m(ClientAppActor pid=320636)[0m DP training completed: 44 steps, sample rate=0.022727[32m [repeated 3x across cluster][0m
+[36m(ClientAppActor pid=320628)[0m DP training completed: 77 steps, sample rate=0.012987
+[36m(ClientAppActor pid=320632)[0m DP training completed: 76 steps, sample rate=0.013158
+[36m(ClientAppActor pid=320631)[0m DP training completed: 97 steps, sample rate=0.010309
+[36m(ClientAppActor pid=320629)[0m DP training completed: 100 steps, sample rate=0.010000
+DP Round 2: Maximum cumulative epsilon = 1.5608
+DP-FL Round 2: Test Accuracy = 22.55%
+[36m(ClientAppActor pid=320632)[0m DP training completed: 44 steps, sample rate=0.022727
+[36m(ClientAppActor pid=320629)[0m DP training completed: 76 steps, sample rate=0.013158
+[36m(ClientAppActor pid=320631)[0m DP training completed: 77 steps, sample rate=0.012987[32m [repeated 2x across cluster][0m
+[36m(ClientAppActor pid=320628)[0m DP training completed: 100 steps, sample rate=0.010000
+DP Round 3: Maximum cumulative epsilon = 1.7490
+DP-FL Round 3: Test Accuracy = 27.53%
+[36m(ClientAppActor pid=320636)[0m DP training completed: 44 steps, sample rate=0.022727
+[36m(ClientAppActor pid=320629)[0m DP training completed: 100 steps, sample rate=0.010000[32m [repeated 2x across cluster][0m
+DP Round 4: Maximum cumulative epsilon = 1.9217
+DP-FL Round 4: Test Accuracy = 30.33%
+[36m(ClientAppActor pid=320629)[0m DP training completed: 44 steps, sample rate=0.022727[32m [repeated 3x across cluster][0m
+[36m(ClientAppActor pid=320636)[0m DP training completed: 97 steps, sample rate=0.010309
+[36m(ClientAppActor pid=320631)[0m DP training completed: 76 steps, sample rate=0.013158
+[36m(ClientAppActor pid=320632)[0m DP training completed: 77 steps, sample rate=0.012987
+[36m(ClientAppActor pid=320628)[0m DP training completed: 100 steps, sample rate=0.010000
+DP Round 5: Maximum cumulative epsilon = 2.0832
+DP-FL Round 5: Test Accuracy = 31.43%
+[36m(ClientAppActor pid=320631)[0m DP training completed: 44 steps, sample rate=0.022727
+[36m(ClientAppActor pid=320636)[0m DP training completed: 100 steps, sample rate=0.010000
+[36m(ClientAppActor pid=320629)[0m DP training completed: 97 steps, sample rate=0.010309[32m [repeated 3x across cluster][0m
+DP Round 6: Maximum cumulative epsilon = 2.2358
+DP-FL Round 6: Test Accuracy = 32.53%
+[36m(ClientAppActor pid=320632)[0m DP training completed: 44 steps, sample rate=0.022727
+[36m(ClientAppActor pid=320636)[0m DP training completed: 100 steps, sample rate=0.010000
+[36m(ClientAppActor pid=320631)[0m DP training completed: 97 steps, sample rate=0.010309
+[36m(ClientAppActor pid=320629)[0m DP training completed: 76 steps, sample rate=0.013158
+DP Round 7: Maximum cumulative epsilon = 2.3808
+DP-FL Round 7: Test Accuracy = 33.78%
+[36m(ClientAppActor pid=320631)[0m DP training completed: 44 steps, sample rate=0.022727[32m [repeated 2x across cluster][0m
+[36m(ClientAppActor pid=320629)[0m DP training completed: 77 steps, sample rate=0.012987
+[36m(ClientAppActor pid=320632)[0m DP training completed: 97 steps, sample rate=0.010309
+DP Round 8: Maximum cumulative epsilon = 2.5195
+DP-FL Round 8: Test Accuracy = 34.07%
+[36m(ClientAppActor pid=320632)[0m DP training completed: 44 steps, sample rate=0.022727[32m [repeated 3x across cluster][0m
+[36m(ClientAppActor pid=320628)[0m DP training completed: 77 steps, sample rate=0.012987
+[36m(ClientAppActor pid=320636)[0m DP training completed: 76 steps, sample rate=0.013158
+DP Round 9: Maximum cumulative epsilon = 2.6526
+DP-FL Round 9: Test Accuracy = 34.73%
+[36m(ClientAppActor pid=320636)[0m DP training completed: 44 steps, sample rate=0.022727[32m [repeated 3x across cluster][0m
+[36m(ClientAppActor pid=320631)[0m DP training completed: 76 steps, sample rate=0.013158
+[36m(ClientAppActor pid=320629)[0m DP training completed: 77 steps, sample rate=0.012987
+[36m(ClientAppActor pid=320628)[0m DP training completed: 100 steps, sample rate=0.010000
+[36m(ClientAppActor pid=320632)[0m DP training completed: 97 steps, sample rate=0.010309
+DP Round 10: Maximum cumulative epsilon = 2.7804
+DP-FL Round 10: Test Accuracy = 35.80%
