@@ -20,7 +20,7 @@ DEVICE = torch.device(
     "cuda" if torch.cuda.is_available() else "cpu"
 )
 
-rng = np.random.default_rng(42)
+rng = np.random.default_rng(143)
 
 # Select model from command line
 checkpoint = (
@@ -280,6 +280,53 @@ print(
     f"{attack_advantage * 100:.2f}%"
 )
 
+
 print("Random Guessing Baseline: 50.00%")
 
+# ---------------------------------
+# Confusion Matrix
+# ---------------------------------
+
+# Actual members
+tp = int(np.sum(eval_member <= best_threshold))
+fn = int(np.sum(eval_member > best_threshold))
+
+# Actual non-members
+fp = int(np.sum(eval_nonmember <= best_threshold))
+tn = int(np.sum(eval_nonmember > best_threshold))
+
+print("\n================================")
+print("         CONFUSION MATRIX")
 print("================================")
+
+print(
+    f"{'Actual group':<20}"
+    f"{'Predicted member':>20}"
+    f"{'Predicted non-member':>25}"
+)
+
+print("-" * 65)
+
+member_label = f"{len(eval_member):,} members"
+nonmember_label = f"{len(eval_nonmember):,} non-members"
+
+print(
+    f"{member_label:<20}"
+    f"{tp:>20,}"
+    f"{fn:>25,}"
+)
+
+print(
+    f"{nonmember_label:<20}"
+    f"{fp:>20,}"
+    f"{tn:>25,}"
+)
+
+print("-" * 65)
+
+total_correct = tp + tn
+total_images = len(eval_member) + len(eval_nonmember)
+
+print(f"Correct predictions: {total_correct:,}/{total_images:,}")
+print("================================")
+
